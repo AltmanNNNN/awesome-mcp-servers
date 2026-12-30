@@ -353,6 +353,8 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 > Access to research papers, genetic data, and specialized datasets.
 
+- [Facial Harmony MCP](https://github.com/AltmanNNNN/facial-harmony-mcp) - Public read-only Streamable HTTP MCP server (`https://facial-harmony.com/api/mcp`) for facial geometry classification, haircut matching, 3-axis eye geometry, 12-season color palettes, and 478-point MediaPipe landmark benchmarks.
+
 - <img src="https://cdn.simpleicons.org/arxiv/B31B1B" height="14"/> [ArXiv](https://github.com/blazickjp/arxiv-mcp-server) - Search ArXiv research papers
 - <img src="https://api.iconify.design/mdi:dna.svg?color=%23E34234" height="14"/> [Ancestry](https://github.com/reeeeemo/ancestry-mcp) - Read .ged files and genetic data
 - <img src="https://probe.dev/favicon.ico" height="14"/> [Probe.dev](https://mcp.probe.dev) - Professional media analysis and validation MCP server with FFprobe, MediaInfo, and comprehensive reporting capabilities
